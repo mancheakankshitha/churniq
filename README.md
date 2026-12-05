@@ -19,7 +19,3 @@ streamlit run app.py
 Overview · EDA & Insights · Model Performance (live threshold slider) · SHAP Explainability (beeswarm + dependence) ·
 Business Impact (risk tiers, campaign profit simulator, download target list) · Predict Customer (probability + SHAP reasons + actions)
 
-## Resume bullet (use the numbers train.py prints on your machine)
-Built an end-to-end customer churn system on 7,043 telecom customers (Python, XGBoost, SHAP, Streamlit): compared 4 models with
-5-fold CV, tuned XGBoost with GridSearch to reach ROC-AUC 0.85 and ~74% recall, explained predictions with SHAP (contract type and
-tenure as top drivers), and shipped a 6-page dashboard with a retention-ROI simulator.
